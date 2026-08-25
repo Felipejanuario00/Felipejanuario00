@@ -1,84 +1,56 @@
-👋 Olá, eu sou o Felipe!
+Olá, eu sou o Felipe
 
-Graduando em Inteligência Artificial | Python • Dados • Automação
+Sou de Sabará, Minas Gerais, e atualmente curso Inteligência Artificial. Estou aprendendo Python e desenvolvendo projetos para colocar em prática o que estudo na faculdade.
 
+Antes de entrar na área de tecnologia, adquiri experiência com vendas, negociação, atendimento ao cliente, logística e operações. Quero aproveitar essa experiência profissional junto com a programação para criar soluções úteis e entender problemas reais.
 
+No momento, busco uma oportunidade de estágio em tecnologia, principalmente nas áreas de Python, dados, automação ou Inteligência Artificial.
 
+O que estou estudando
 
-</div>
+Python e lógica de programação
 
-👨‍💻 Sobre mim
+Estruturas condicionais e de repetição
 
-Sou estudante de Inteligência Artificial e estou construindo minha carreira em tecnologia por meio de projetos práticos em Python.
+Listas, dicionários e funções
 
-Tenho experiência profissional nas áreas de vendas, negociação, atendimento ao cliente, logística e operações. Essa trajetória desenvolveu minha comunicação, organização, responsabilidade, trabalho em equipe e foco em resultados — habilidades que agora levo para a área de tecnologia.
+Git e GitHub
 
-🎓 Graduando em Inteligência Artificial
+Fundamentos de Inteligência Artificial
 
-🐍 Desenvolvendo projetos em Python
-
-📚 Estudando lógica de programação, dados e automação
-
-🚀 Buscando minha primeira oportunidade de estágio em tecnologia
-
-📍 Sabará, Minas Gerais, Brasil
-
-🛠️ Tecnologias e ferramentas
-
-<div align="center">
+Ferramentas que utilizo
 
 
 
 
 
 
-</div>
+Projetos
 
-🚀 Projetos em destaque
+Calculadora de Lucro
 
-Projeto
+Projeto em Python que calcula o faturamento, o lucro e a margem de lucro de um produto ou serviço. Desenvolvi esse programa para praticar entrada de dados, cálculos e estruturas condicionais.
 
-Descrição
+Sistema de Cadastro de Clientes
 
-Tecnologias
+Sistema feito em Python para cadastrar e exibir informações de clientes pelo terminal. Nesse projeto, pratiquei listas, dicionários, repetições e organização do código.
 
-💰 Calculadora de Lucro
+Experiência profissional
 
-Calcula custos, faturamento, lucro e margem de lucro de produtos ou serviços.
+Minha experiência anterior me ajudou a desenvolver habilidades que também são importantes na tecnologia:
 
-Python
+Comunicação e atendimento ao cliente
 
-👥 Sistema de Cadastro de Clientes
+Vendas e negociação
 
-Registra e organiza dados de clientes utilizando interação pelo terminal.
+Organização de processos
 
-Python
+Trabalho em equipe
 
-💼 Experiência que agrega à tecnologia
+Compromisso com metas e resultados
 
-Vendas e negociação: comunicação, entendimento das necessidades do cliente e foco em metas
-
-Atendimento ao cliente: relacionamento, escuta e resolução de problemas
-
-Logística e operações: organização de processos, responsabilidade e trabalho em equipe
-
-📊 Estatísticas do GitHub
-
-<div align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=FelipeJanuario0&show_icons=true&theme=tokyonight&locale=pt-br&hide_border=true" alt="Estatísticas do GitHub de Felipe" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=FelipeJanuario0&layout=compact&theme=tokyonight&locale=pt-br&hide_border=true" alt="Linguagens mais usadas por Felipe" />
-
-</div>
-
-🎯 Objetivo profissional
-
-Busco uma oportunidade de estágio em Python, Inteligência Artificial, dados ou automação para aplicar meus conhecimentos, aprender com projetos reais e contribuir com dedicação e visão de negócio.
+GitHub
 
 
 
-
-
-</div>
-
-<div align="center">
+Estou construindo meu portfólio aos poucos e registrando aqui minha evolução nos estudos de programação.
