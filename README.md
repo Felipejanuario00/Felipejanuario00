@@ -1,51 +1,84 @@
 👋 Olá, eu sou o Felipe!
 
+Graduando em Inteligência Artificial | Python • Dados • Automação
+
+
+
+
+</div>
+
+👨‍💻 Sobre mim
+
+Sou estudante de Inteligência Artificial e estou construindo minha carreira em tecnologia por meio de projetos práticos em Python.
+
+Tenho experiência profissional nas áreas de vendas, negociação, atendimento ao cliente, logística e operações. Essa trajetória desenvolveu minha comunicação, organização, responsabilidade, trabalho em equipe e foco em resultados — habilidades que agora levo para a área de tecnologia.
+
 🎓 Graduando em Inteligência Artificial
-🐍 Estudando Python, lógica de programação, dados e automação
-🚀 Construindo projetos práticos e buscando minha primeira oportunidade de estágio em tecnologia
 
-Sou de Sabará, Minas Gerais, e estou em transição para a área de tecnologia. Tenho experiência profissional em logística, operações, vendas e atendimento ao cliente, áreas nas quais desenvolvi organização, responsabilidade, comunicação, negociação, trabalho em equipe e foco em resultados.
+🐍 Desenvolvendo projetos em Python
 
-Atualmente, estou fortalecendo minha base em programação por meio de projetos próprios em Python. Meu objetivo é aplicar meus conhecimentos em situações reais, evoluir constantemente e iniciar minha carreira nas áreas de Inteligência Artificial, Python, dados ou automação.
+📚 Estudando lógica de programação, dados e automação
+
+🚀 Buscando minha primeira oportunidade de estágio em tecnologia
+
+📍 Sabará, Minas Gerais, Brasil
 
 🛠️ Tecnologias e ferramentas
 
+<div align="center">
 
 
 
 
 
-📚 Estudando atualmente
 
-Fundamentos e lógica de programação
+</div>
+
+🚀 Projetos em destaque
+
+Projeto
+
+Descrição
+
+Tecnologias
+
+💰 Calculadora de Lucro
+
+Calcula custos, faturamento, lucro e margem de lucro de produtos ou serviços.
 
 Python
 
-Estruturas condicionais e de repetição
+👥 Sistema de Cadastro de Clientes
 
-Listas, funções e organização de código
+Registra e organiza dados de clientes utilizando interação pelo terminal.
 
-Git e GitHub
+Python
 
-Fundamentos de Inteligência Artificial
+💼 Experiência que agrega à tecnologia
 
-💼 Experiência profissional
+Vendas e negociação: comunicação, entendimento das necessidades do cliente e foco em metas
 
-Experiência com vendas, negociação e atendimento ao cliente
+Atendimento ao cliente: relacionamento, escuta e resolução de problemas
 
-Organização e controle de processos logísticos e operacionais
-
-Comunicação com clientes e trabalho em equipe
-
-Atuação orientada a metas e resultados
+Logística e operações: organização de processos, responsabilidade e trabalho em equipe
 
 📊 Estatísticas do GitHub
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=FelipeJanuario0&show_icons=true&theme=tokyonight&locale=pt-br&hide_border=true" alt="Estatísticas do GitHub de Felipe" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=FelipeJanuario0&layout=compact&theme=tokyonight&locale=pt-br&hide_border=true" alt="Linguagens mais usadas por Felipe" />
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=FelipeJanuario0&show_icons=true&theme=tokyonight&locale=pt-br&hide_border=true" alt="Estatísticas do GitHub de Felipe" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=FelipeJanuario0&layout=compact&theme=tokyonight&locale=pt-br&hide_border=true" alt="Linguagens mais usadas por Felipe" />
+
 </div>
 
 🎯 Objetivo profissional
 
-Busco uma oportunidade de estágio em Python, Inteligência Artificial, dados ou automação, na qual eu possa aprender com profissionais experientes, contribuir com dedicação e transformar conhecimento em soluções práticas.
+Busco uma oportunidade de estágio em Python, Inteligência Artificial, dados ou automação para aplicar meus conhecimentos, aprender com projetos reais e contribuir com dedicação e visão de negócio.
+
+
+
+
+
+</div>
+
+<div align="center">
