@@ -1,50 +1,37 @@
-# Olá, eu sou o Felipe
+# Olá, eu sou o Felipe 👋
 
-Sou de Sabará, Minas Gerais, e atualmente curso **Inteligência Artificial**. Estou aprendendo Python e desenvolvendo projetos para colocar em prática o que estudo na faculdade.
+Sou de Sabará-MG, graduando em **Inteligência Artificial** na Universidade Cruzeiro do Sul, e busco uma oportunidade de **estágio em IA, Dados ou Automação de Processos**.
 
-Antes de entrar na área de tecnologia, adquiri experiência com vendas, negociação, atendimento ao cliente, logística e operações. Quero aproveitar essa experiência profissional junto com a programação para criar soluções úteis e entender problemas reais.
+Antes da tecnologia, trabalhei com logística, operações e atendimento comercial — controle de estoque, conferência de documentos e notas fiscais, CRM e organização de processos. Hoje uso essa experiência para construir soluções que resolvem problemas reais de operação.
 
-No momento, busco uma oportunidade de estágio em tecnologia, principalmente nas áreas de Python, dados, automação ou Inteligência Artificial.
+## 🚀 Projetos em destaque
 
-## O que estou estudando
+### 📦 [StockVision — Dashboard de Controle de Estoque](https://github.com/Felipejanuario00/stockvision-dashboard)
+Dashboard interativo para acompanhar produtos, quantidades e valor do estoque, com filtro por categoria, identificação de itens em estoque crítico, gráficos e exportação de relatório em CSV.
+**Tecnologias:** Python · Pandas · Streamlit · Plotly
 
-- Python e lógica de programação
-- Estruturas condicionais e de repetição
-- Listas, dicionários e funções
-- Git e GitHub
+### 📍 [Consulta de CEP](https://github.com/Felipejanuario00/consulta-cep-python)
+Consulta de endereços a partir do CEP usando a API ViaCEP, com validação de entrada, tratamento de CEP inexistente e de erros de conexão.
+**Tecnologias:** Python · Requests · JSON
+
+### 🌱 Projetos de estudo
+- [Calculadora de Lucro](https://github.com/Felipejanuario00/Calculadora-lucro-python) — faturamento, lucro e margem de produtos em Python.
+- [Sistema de Cadastro de Clientes](https://github.com/Felipejanuario00/sistema-cadastro-clientes) — cadastro e listagem de clientes pelo terminal, com listas e dicionários.
+
+## 🛠️ Tecnologias e ferramentas
+- **Programação:** Python · Git · GitHub
+- **Dados e automação:** Pandas · Streamlit · Plotly · APIs (Requests/JSON)
+- **Web:** HTML5 · CSS3 · JavaScript
+- **Ferramentas:** Microsoft Excel · Pacote Office · CRM
+
+## 📚 O que estou estudando
 - Fundamentos de Inteligência Artificial
+- Python aplicado a dados e automação
+- Análise de dados e visualização
 
-## Ferramentas que utilizo
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat&logo=visual-studio-code&logoColor=white)
-
-## Projetos
-
-### [Calculadora de Lucro](https://github.com/Felipejanuario00/calculadora-lucro-python)
-
-Projeto em Python que calcula o faturamento, o lucro e a margem de lucro de um produto ou serviço. Desenvolvi esse programa para praticar entrada de dados, cálculos e estruturas condicionais.
-
-### [Sistema de Cadastro de Clientes](https://github.com/Felipejanuario00/sistema-cadastro-clientes)
-
-Sistema feito em Python para cadastrar e exibir informações de clientes pelo terminal. Nesse projeto, pratiquei listas, dicionários, repetições e organização do código.
-
-## Experiência profissional
-
-Minha experiência anterior me ajudou a desenvolver habilidades que também são importantes na tecnologia:
-
-- Comunicação e atendimento ao cliente
-- Vendas e negociação
-- Organização de processos
-- Trabalho em equipe
-- Compromisso com metas e resultados
-
-## GitHub
-
-![Linguagens mais usadas](https://github-readme-stats.vercel.app/api/top-langs/?username=Felipejanuario00&layout=compact&theme=transparent&hide_border=true&locale=pt-br)
+## 📫 Contato
+- E-mail: felipejanuario011@gmail.com
+- GitHub: [github.com/Felipejanuario00](https://github.com/Felipejanuario00)
 
 ---
-
-Estou construindo meu portfólio aos poucos e registrando aqui minha evolução nos estudos de programação.
+Estou construindo meu portfólio e registrando aqui minha evolução. Feedbacks são bem-vindos!
