@@ -1,37 +1,37 @@
-# Olá, eu sou o Felipe 👋
+# Felipe Januario
 
-Sou de Sabará-MG, graduando em **Inteligência Artificial** na Universidade Cruzeiro do Sul, e busco uma oportunidade de **estágio em IA, Dados ou Automação de Processos**.
+Graduando em **Inteligência Artificial na Universidade Cruzeiro do Sul**, de Sabará, Minas Gerais. Busco uma oportunidade de **estágio em Python, dados ou automação**, com interesse em aplicar o que estudo a problemas de operação e organização de informações.
 
-Antes da tecnologia, trabalhei com logística, operações e atendimento comercial — controle de estoque, conferência de documentos e notas fiscais, CRM e organização de processos. Hoje uso essa experiência para construir soluções que resolvem problemas reais de operação.
+Tenho experiência em logística, operações e atendimento comercial, com atividades de estoque, conferência de documentos e organização de processos. Esse contato com a rotina de trabalho orienta os projetos que estou desenvolvendo enquanto aprendo programação.
 
-## 🚀 Projetos em destaque
+## Projetos em destaque
 
-### 📦 [StockVision — Dashboard de Controle de Estoque](https://github.com/Felipejanuario00/stockvision-dashboard)
-Dashboard interativo para acompanhar produtos, quantidades e valor do estoque, com filtro por categoria, identificação de itens em estoque crítico, gráficos e exportação de relatório em CSV.
-**Tecnologias:** Python · Pandas · Streamlit · Plotly
+### [StockVision — Análise de estoque](https://github.com/Felipejanuario00/stockvision-dashboard)
 
-### 📍 [Consulta de CEP](https://github.com/Felipejanuario00/consulta-cep-python)
-Consulta de endereços a partir do CEP usando a API ViaCEP, com validação de entrada, tratamento de CEP inexistente e de erros de conexão.
-**Tecnologias:** Python · Requests · JSON
+Dashboard que lê planilhas e permite acompanhar quantidades, valor do estoque e produtos que precisam de reposição. Inclui filtros, gráficos e exportação dos dados selecionados. É o projeto em que mais aproximo meus estudos de dados da experiência em logística.
 
-### 🌱 Projetos de estudo
-- [Calculadora de Lucro](https://github.com/Felipejanuario00/Calculadora-lucro-python) — faturamento, lucro e margem de produtos em Python.
-- [Sistema de Cadastro de Clientes](https://github.com/Felipejanuario00/sistema-cadastro-clientes) — cadastro e listagem de clientes pelo terminal, com listas e dicionários.
+**Na prática:** leitura e transformação de dados com Pandas, visualização com Plotly e interface com Streamlit.
 
-## 🛠️ Tecnologias e ferramentas
-- **Programação:** Python · Git · GitHub
-- **Dados e automação:** Pandas · Streamlit · Plotly · APIs (Requests/JSON)
-- **Web:** HTML5 · CSS3 · JavaScript
-- **Ferramentas:** Microsoft Excel · Pacote Office · CRM
+### [Consulta de CEP](https://github.com/Felipejanuario00/consulta-cep-python)
 
-## 📚 O que estou estudando
-- Fundamentos de Inteligência Artificial
-- Python aplicado a dados e automação
-- Análise de dados e visualização
+Aplicação de terminal que consulta endereços no ViaCEP, valida o formato da entrada e trata CEP inexistente e falhas de conexão.
 
-## 📫 Contato
-- E-mail: felipejanuario011@gmail.com
-- GitHub: [github.com/Felipejanuario00](https://github.com/Felipejanuario00)
+**Na prática:** Python, Requests, requisições HTTP e leitura de JSON.
 
----
-Estou construindo meu portfólio e registrando aqui minha evolução. Feedbacks são bem-vindos!
+### Fundamentos em Python
+
+- [Cadastro de clientes](https://github.com/Felipejanuario00/sistema-cadastro-clientes): cadastro, listagem, edição e exclusão pelo terminal, com funções, listas e dicionários. Os dados ficam na memória durante a execução.
+- [Calculadora de lucro](https://github.com/Felipejanuario00/Calculadora-lucro-python): cálculo de lucro, faturamento e margem a partir de custo, venda e quantidade. Exercício de lógica e operações matemáticas.
+
+## Conhecimentos em desenvolvimento
+
+- **Python:** lógica de programação, funções, estruturas de dados e tratamento de erros.
+- **Dados:** Pandas, leitura de planilhas e visualização com Plotly e Streamlit.
+- **Integrações e versionamento:** consumo de APIs com Requests, JSON, Git e GitHub.
+- **Outras ferramentas e estudos:** Excel, Pacote Office, CRM e fundamentos de HTML, CSS e JavaScript.
+
+Na graduação, estudo os fundamentos de Inteligência Artificial. Nos projetos, meu foco atual é consolidar Python e análise de dados, melhorar a organização do código e documentar como executar cada aplicação.
+
+## Contato
+
+[felipejanuario011@gmail.com](mailto:felipejanuario011@gmail.com) · [GitHub](https://github.com/Felipejanuario00)
